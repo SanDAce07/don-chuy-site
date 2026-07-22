@@ -1,5 +1,5 @@
 const doordashUrl =
-  "https://www.doordash.com/store/don-chuy-west-monroe-32540067/";
+  "https://www.doordash.com/store/don-chuy-west-monroe-west-monroe-32540067/50871346/";
 const directionsUrl =
   "https://www.google.com/maps/search/?api=1&query=Don%20Chuy%20Mexican%20Grill%20125%20Constitution%20Dr%20West%20Monroe%20LA%2071292";
 
@@ -65,6 +65,192 @@ const grillItems = [
   },
 ];
 
+const fullMenu = [
+  {
+    category: "Appetizers",
+    note: "Dips and shareables for the table.",
+    items: [
+      ["Cheese Dip", "$4.99+"],
+      ["Cheese Dip with Ground Beef", "$5.99"],
+      ["Cheese Dip with Spinach", "$5.99"],
+      ["Bean Dip", "$4.99"],
+      ["Guacamole Mexicano", "$5.99"],
+      ["Chorizo Cheese Dip", "$6.50"],
+      ["Seafood Cheese Dip", "$7.99"],
+    ],
+  },
+  {
+    category: "Nachos",
+    note: "Loaded plates with queso, beans, and protein options.",
+    items: [
+      ["Mountain Nachos", "$12.99"],
+      ["Nachos Al Carbon", "$14.99"],
+      ["Appetizer Sampler", "$18.99"],
+    ],
+  },
+  {
+    category: "Quesadillas",
+    note: "Grilled flour tortillas with cheese and favorite fillings.",
+    items: [
+      ["Ground Beef Quesadilla", "$12.99"],
+      ["Chorizo Quesadilla", "$13.99"],
+      ["Brisket Quesadilla", "$14.99"],
+      ["Mesquite Grilled Chicken Quesadilla", "$14.99"],
+      ["Pork Carnitas Quesadilla", "$14.99"],
+      ["Spinach Quesadilla", "$14.99"],
+      ["Chicken and Spinach Quesadilla", "$16.99"],
+      ["Skirt Steak Fajitas Quesadilla", "$17.99"],
+      ["Shrimp Quesadilla", "$17.99"],
+    ],
+  },
+  {
+    category: "Salads",
+    note: "Fresh greens with house dressing options.",
+    items: [
+      ["Taco Salad", "$14.99"],
+      ["Mesquite Shrimp Salad", "$18.99"],
+      ["Mesquite Salmon Salad", "$19.99"],
+    ],
+  },
+  {
+    category: "Soups",
+    note: "Comfort bowls from the kitchen.",
+    items: [
+      ["Mexico City Tortilla Soup", "$10.99"],
+      ["Black Bean Soup", "$10.99"],
+    ],
+  },
+  {
+    category: "Chef's Selection",
+    note: "Don Chuy dinner plates, seafood, ribs, and house combinations.",
+    items: [
+      ["Chile Colorado", "$17.99"],
+      ["Coctel De Camaron", "$18.99"],
+      ["El Mexicano", "$18.99"],
+      ["Texas Combo", "$18.99"],
+      ["Chile Relleno", "$19.99"],
+      ["Pollo Poblano", "$20.99"],
+      ["Steak Picado", "$20.99"],
+      ["Chori Pollo", "$21.99"],
+      ["Happy Plate", "$15.99"],
+      ["Happy Plate Trio", "$21.99"],
+      ["Mamacita's Chicken", "$21.99"],
+      ["Mexican Pechuga", "$21.99"],
+      ["Mesquite Grilled Salmon", "$25.99"],
+      ["Mesquite Grilled Tuna", "$25.99"],
+      ["Baby Back Ribs", "$27.99"],
+    ],
+  },
+  {
+    category: "Mesquite Grilled Fajitas",
+    note: "Served with tortillas, fajita vegetables, rice, beans, and classic sides.",
+    items: [
+      ["Sizzling Chicken Fajita", "$21.99"],
+      ["Toro Tapado", "$21.99"],
+      ["Sizzling Skirt Steak Fajita", "$24.99"],
+      ["Mesquite Grilled Chicken and Skirt Steak", "$25.99"],
+      ["Mesquite Chicken and Shrimp Fajita", "$26.99"],
+      ["Sizzling Mesquite Shrimp Brochettes", "$26.99"],
+      ["Ribs and Brochettes Combo", "$27.99"],
+      ["Skirt Steak and Shrimp Fajita", "$27.99"],
+      ["Sizzling Camarones", "$28.99"],
+      ["The Trio", "$30.99"],
+      ["Fajita Steak Tampiquena", "$32.99"],
+      ["The Classic Molcajete", "$43.99"],
+      ["Parrilla Mexicana", "$43.99"],
+      ["Toro Pinto", "$18.99"],
+      ["Vegetable Fajita", "$19.99"],
+    ],
+  },
+  {
+    category: "Enchiladas",
+    note: "Classic plates with rice and beans.",
+    items: [
+      ["Cheese and Onion Enchiladas", "$15.99"],
+      ["Combination Enchiladas", "$16.99"],
+      ["Enchiladas Supremas", "$16.99"],
+      ["Enchiladas Suizas", "$16.99"],
+      ["Blue Enchiladas", "$17.99"],
+      ["Don Chuy Enchiladas", "$17.99"],
+    ],
+  },
+  {
+    category: "Burritos",
+    note: "Smothered, grilled, and fried burrito plates.",
+    items: [
+      ["Burrito Grande", "$14.99"],
+      ["Pollo Fundido Burrito", "$14.99"],
+      ["Burrito Supremo", "$15.99"],
+      ["Grilled Chicken Burrito", "$16.99"],
+      ["Ground Beef Burrito", "$16.99"],
+      ["Pork Carnitas Burrito", "$16.99"],
+      ["Roasted Brisket Burrito", "$16.99"],
+      ["Grilled Shrimp Burrito", "$18.99"],
+      ["Skirt Steak Burrito", "$18.99"],
+    ],
+  },
+  {
+    category: "Tacos",
+    note: "Street-style, crispy, seafood, and dinner taco plates.",
+    items: [
+      ["Single Puff Crispy Taco", "$13.99"],
+      ["Taco Dinner", "$15.00"],
+      ["Street Tacos", "$15.99"],
+      ["Baja Seafood Tacos", "$18.99"],
+    ],
+  },
+  {
+    category: "Chimichangas and Tamales",
+    note: "Crisp, sauced, and served with rice and beans.",
+    items: [
+      ["Hot Tamales Dinner", "$14.99"],
+      ["Chimichangas Dinner", "$16.99"],
+    ],
+  },
+  {
+    category: "Desserts",
+    note: "Sweet finishes for the table.",
+    items: [
+      ["Sopapilla", "$5.75"],
+      ["2 Scoops of Ice Cream", "$6.25"],
+      ["Fried Ice Cream", "$7.99"],
+      ["Mexican Churros", "$7.99"],
+      ["Mexican Flan", "$7.99"],
+    ],
+  },
+  {
+    category: "Lunch Platillos Combinados",
+    note: "Lunch combinations served with rice and beans.",
+    items: [
+      ["Combo 1 Lunch", "$10.99"],
+      ["Combo 2 Lunch", "$11.99"],
+    ],
+  },
+  {
+    category: "Lunch Menu",
+    note: "Lunch portions and weekday-friendly favorites.",
+    items: [
+      ["Single Puff Crispy Taco Lunch", "$10.99"],
+      ["Street Tacos Lunch", "$11.25"],
+      ["Mexican Pechuga Lunch", "$11.99"],
+      ["Pollo Poblano Lunch", "$11.99"],
+      ["Taco Salad Lunch", "$11.99"],
+      ["Chori Pollo Lunch", "$12.99"],
+      ["Happy Plate Lunch", "$12.99"],
+      ["Lunch Fajitas", "$12.99"],
+      ["Burrito Supremo Lunch", "$13.99"],
+      ["Chimichanga Lunch", "$13.99"],
+      ["Toro Pinto Lunch", "$17.99"],
+    ],
+  },
+];
+
+const menuId = (category: string) =>
+  `menu-${category
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/(^-|-$)/g, "")}`;
+
 const hours = [
   ["Monday", "11:00 AM - 9:30 PM"],
   ["Tuesday", "11:00 AM - 9:30 PM"],
@@ -113,6 +299,7 @@ export default function Home() {
         </a>
         <nav>
           <a href="#menu">Menu</a>
+          <a href="#full-menu">Full Menu</a>
           <a href="#visit">Visit</a>
           <a className="nav-order" href={doordashUrl}>
             Order
@@ -191,6 +378,68 @@ export default function Home() {
               <p>{item.description}</p>
             </article>
           ))}
+        </div>
+      </section>
+
+      <section
+        className="full-menu-section"
+        id="full-menu"
+        aria-labelledby="full-menu-title"
+      >
+        <div className="full-menu-intro">
+          <div>
+            <p className="eyebrow">Complete DoorDash menu</p>
+            <h2 id="full-menu-title">Browse the full Don Chuy menu.</h2>
+          </div>
+          <p>
+            Item names and listed prices are mirrored from the DoorDash-powered
+            ordering menu. Use DoorDash for live availability, modifiers,
+            current prices, taxes, fees, and checkout.
+          </p>
+        </div>
+        <div className="category-nav" aria-label="Menu categories">
+          {fullMenu.map((section) => (
+            <a href={`#${menuId(section.category)}`} key={section.category}>
+              {section.category}
+            </a>
+          ))}
+        </div>
+        <div className="full-menu-list">
+          {fullMenu.map((section) => (
+            <section
+              className="menu-category"
+              id={menuId(section.category)}
+              key={section.category}
+              aria-labelledby={`${menuId(section.category)}-title`}
+            >
+              <div className="category-heading">
+                <div>
+                  <h3 id={`${menuId(section.category)}-title`}>
+                    {section.category}
+                  </h3>
+                  <p>{section.note}</p>
+                </div>
+                <span>{section.items.length} items</span>
+              </div>
+              <div className="menu-item-list">
+                {section.items.map(([name, price]) => (
+                  <article className="full-menu-item" key={name}>
+                    <h4>{name}</h4>
+                    <strong>{price}</strong>
+                  </article>
+                ))}
+              </div>
+            </section>
+          ))}
+        </div>
+        <div className="menu-order-strip">
+          <p>
+            Ready to customize proteins, sides, sizes, and add-ons? DoorDash has
+            the live options.
+          </p>
+          <a className="button button-dark" href={doordashUrl}>
+            Order Full Menu on DoorDash
+          </a>
         </div>
       </section>
 

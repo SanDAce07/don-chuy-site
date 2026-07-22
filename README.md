@@ -1,9 +1,9 @@
 # Don Chuy Mexican Grill West Monroe
 
 A polished one-page website for Don Chuy Mexican Grill in West Monroe,
-Louisiana. The page features restaurant-first branding, DoorDash-referenced
-menu highlights, hours, location details, call links, directions, and online
-ordering calls-to-action.
+Louisiana. The page features restaurant-first branding, a full
+DoorDash-referenced menu, hours, location details, call links, directions, and
+online ordering calls-to-action.
 
 ## Content Sources
 

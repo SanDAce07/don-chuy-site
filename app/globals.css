@@ -168,13 +168,15 @@ nav a {
 h1,
 h2,
 h3,
+h4,
 p {
   letter-spacing: 0;
 }
 
 h1,
 h2,
-h3 {
+h3,
+h4 {
   margin: 0;
 }
 
@@ -309,6 +311,7 @@ h1 {
 }
 
 .section-heading h2,
+.full-menu-intro h2,
 .feature-copy h2,
 .dessert-band h2,
 .visit-copy h2,
@@ -389,6 +392,148 @@ h1 {
 .menu-card p {
   font-size: 0.98rem;
   margin: 14px 0 0;
+}
+
+.full-menu-section {
+  background: var(--charcoal);
+  color: var(--cream);
+  padding: 96px 48px;
+}
+
+.full-menu-intro {
+  align-items: end;
+  display: grid;
+  gap: 44px;
+  grid-template-columns: minmax(240px, 0.9fr) minmax(0, 1.1fr);
+  margin-bottom: 34px;
+}
+
+.full-menu-intro h2 {
+  color: var(--cream);
+}
+
+.full-menu-intro > p {
+  color: rgba(255, 248, 238, 0.74);
+  font-size: 1rem;
+  line-height: 1.7;
+  margin: 0;
+  max-width: 720px;
+}
+
+.category-nav {
+  border-bottom: 1px solid rgba(255, 248, 238, 0.14);
+  border-top: 1px solid rgba(255, 248, 238, 0.14);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 18px 0;
+}
+
+.category-nav a {
+  background: rgba(255, 248, 238, 0.08);
+  border: 1px solid rgba(255, 248, 238, 0.13);
+  color: rgba(255, 248, 238, 0.84);
+  font-size: 0.78rem;
+  font-weight: 900;
+  padding: 9px 12px;
+  text-transform: uppercase;
+}
+
+.full-menu-list {
+  display: grid;
+  gap: 22px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 34px;
+}
+
+.menu-category {
+  background: #fffdf7;
+  color: var(--foreground);
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.category-heading {
+  align-items: start;
+  background: var(--sage);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  padding: 24px;
+}
+
+.category-heading h3 {
+  color: var(--charcoal);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.75rem;
+  line-height: 1.1;
+}
+
+.category-heading p {
+  color: rgba(38, 25, 19, 0.68);
+  line-height: 1.55;
+  margin: 8px 0 0;
+}
+
+.category-heading span {
+  background: var(--green);
+  color: #fffdf7;
+  flex: 0 0 auto;
+  font-size: 0.74rem;
+  font-weight: 900;
+  padding: 8px 10px;
+  text-transform: uppercase;
+}
+
+.menu-item-list {
+  display: grid;
+}
+
+.full-menu-item {
+  align-items: start;
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1fr auto;
+  min-height: 58px;
+  padding: 16px 24px;
+}
+
+.full-menu-item:last-child {
+  border-bottom: 0;
+}
+
+.full-menu-item h4 {
+  color: var(--charcoal);
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+.full-menu-item strong {
+  color: var(--red);
+  font-size: 0.98rem;
+  white-space: nowrap;
+}
+
+.menu-order-strip {
+  align-items: center;
+  background: var(--gold);
+  color: var(--charcoal);
+  display: flex;
+  gap: 24px;
+  justify-content: space-between;
+  margin-top: 28px;
+  padding: 24px;
+}
+
+.menu-order-strip p {
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.5;
+  margin: 0;
+  max-width: 720px;
 }
 
 .feature-section {
@@ -557,10 +702,21 @@ dd {
 
   .intro-section,
   .menu-section,
+  .full-menu-section,
   .feature-section,
   .visit-section {
     grid-template-columns: 1fr;
     padding: 78px 24px;
+  }
+
+  .full-menu-intro,
+  .full-menu-list {
+    grid-template-columns: 1fr;
+  }
+
+  .full-menu-intro {
+    align-items: start;
+    gap: 18px;
   }
 
   .intro-copy {
@@ -637,6 +793,7 @@ dd {
   }
 
   .section-heading h2,
+  .full-menu-intro h2,
   .feature-copy h2,
   .dessert-band h2,
   .visit-copy h2,
@@ -650,6 +807,37 @@ dd {
 
   .grill-list article {
     grid-template-columns: 1fr;
+  }
+
+  .category-heading,
+  .full-menu-item,
+  .menu-order-strip {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .full-menu-item {
+    grid-template-columns: 1fr;
+  }
+
+  .category-nav {
+    flex-wrap: nowrap;
+    margin-left: -18px;
+    margin-right: -18px;
+    overflow-x: auto;
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .category-nav a {
+    flex: 0 0 auto;
+  }
+
+  .category-heading,
+  .full-menu-item,
+  .menu-order-strip {
+    padding-left: 18px;
+    padding-right: 18px;
   }
 
   .hours-title,

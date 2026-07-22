@@ -34,10 +34,18 @@ test("server-renders the Don Chuy homepage", async () => {
   assert.match(html, /<title>Don Chuy Mexican Grill \| West Monroe, LA<\/title>/i);
   assert.match(html, /Don Chuy Mexican Grill/);
   assert.match(html, /Order on DoorDash/);
-  assert.match(html, /https:\/\/www\.doordash\.com\/store\/don-chuy-west-monroe-32540067\//);
+  assert.match(
+    html,
+    /https:\/\/www\.doordash\.com\/store\/don-chuy-west-monroe-west-monroe-32540067\/50871346\//,
+  );
   assert.match(html, /125 Constitution Dr/);
   assert.match(html, /318-855-3990/);
   assert.match(html, /Mesquite Grilled Chicken Quesadilla/);
+  assert.match(html, /Complete DoorDash menu/);
+  assert.match(html, /Burrito Grande/);
+  assert.match(html, /Fried Ice Cream/);
+  assert.match(html, /Lunch Platillos Combinados/);
+  assert.match(html, /Order Full Menu on DoorDash/);
   assert.match(html, /"@type":"Restaurant"/);
   assert.match(html, /og:image/);
   assert.doesNotMatch(html, /codex-preview|Your site is taking shape|SkeletonPreview/);
