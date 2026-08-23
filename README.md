@@ -23,6 +23,21 @@ npm run build
 npm test
 ```
 
+## Deploy on Vercel
+
+Import `SanDAce07/don-chuy-site` in Vercel and use the detected Next.js
+settings:
+
+- Framework preset: Next.js
+- Install command: `npm install`
+- Build command: `npm run build`
+- Development command: `npm run dev`
+
+Optional environment variable:
+
+- `NEXT_PUBLIC_SITE_URL`: canonical production URL, for example
+  `https://www.example.com`. Vercel preview URLs work without it.
+
 ## Project Shape
 
 - `app/page.tsx`: homepage content and customer navigation choices
@@ -35,3 +50,4 @@ npm test
 - `public/og.png`: generated social preview and homepage visual
 - `public/dishes/`: generated popular-dish photography
 - `.openai/hosting.json`: Sites hosting metadata
+- `vercel.json`: Vercel project build settings

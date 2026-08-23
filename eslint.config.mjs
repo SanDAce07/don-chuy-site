@@ -11,7 +11,11 @@ const eslintConfig = defineConfig([
     ".next/**",
     "out/**",
     "build/**",
+    "db/index.ts",
+    "examples/**",
     "next-env.d.ts",
+    "vite.config.ts",
+    "worker/**",
   ]),
 ]);
 
